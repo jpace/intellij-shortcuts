@@ -1,0 +1,34 @@
+<keymap version="1" name="IJ JPace C979" parent="Default for GNOME">
+  <action id="EditorDeleteLine">
+    <keyboard-shortcut first-keystroke="ctrl y" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt y" />
+  </action>
+  <action id="EditorDeleteToLineEnd">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt delete" />
+  </action>
+  <action id="EditorDeleteToLineStart">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt back_space" />
+  </action>
+  <action id="EditorSearchSession.NextOccurrenceAction">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt down" />
+  </action>
+  <action id="EditorSearchSession.PrevOccurrence">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt up" />
+  </action>
+  <action id="IntentionActionAsAction_com.intellij.openapi.editor.actions.FlipCommaIntention">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt comma" />
+  </action>
+  <action id="NextSplitter">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt kp_right" />
+  </action>
+  <action id="PrevSplitter">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt kp_left" />
+  </action>
+  <action id="UpdateRunningApplication" />
+  <action id="android.deploy.ApplyChanges">
+    <keyboard-shortcut first-keystroke="ctrl f10" />
+  </action>
+  <action id="android.deploy.CodeSwap">
+    <keyboard-shortcut first-keystroke="ctrl alt f10" />
+  </action>
+</keymap>

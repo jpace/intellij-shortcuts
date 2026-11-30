@@ -50,9 +50,6 @@
   <action id="IntentionActionAsAction_com.intellij.openapi.editor.actions.FlipCommaIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt comma" />
   </action>
-  <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.k2.codeinsight.intentions.AddNamesToCallArgumentsIntention">
-    <keyboard-shortcut first-keystroke="shift ctrl meta alt k" second-keystroke="a" />
-  </action>
   <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.k2.codeinsight.intentions.RemoveAllArgumentNamesIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt k" second-keystroke="d" />
   </action>
@@ -91,6 +88,12 @@
   </action>
   <action id="ShowBookmarks">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="m" />
+  </action>
+  <action id="GotoPreviousBookmark">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="kp_up" />
+  </action>
+  <action id="GotoNextBookmark">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="kp_down" />
   </action>
   <action id="Stop">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt l" second-keystroke="s" />

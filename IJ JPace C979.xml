@@ -41,6 +41,21 @@
   <action id="Forward">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt kp_right" />
   </action>
+  <action id="GotoBookmark1">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="end" />
+  </action>
+  <action id="GotoBookmark2">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="kp_down" />
+  </action>
+  <action id="GotoBookmark3">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="page_down" />
+  </action>
+  <action id="GotoNextBookmark">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="plus" />
+  </action>
+  <action id="GotoPreviousBookmark">
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="minus" />
+  </action>
   <action id="GotoTest">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="t" />
   </action>
@@ -87,19 +102,13 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="s" />
   </action>
   <action id="ShowBookmarks">
-    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="m" />
-  </action>
-  <action id="GotoPreviousBookmark">
-    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="kp_up" />
-  </action>
-  <action id="GotoNextBookmark">
-    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="kp_down" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="begin" />
   </action>
   <action id="Stop">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt l" second-keystroke="s" />
   </action>
   <action id="ToggleBookmarkWithMnemonic">
-    <keyboard-shortcut first-keystroke="shift ctrl meta alt j" second-keystroke="b" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta alt begin" second-keystroke="multiply" />
   </action>
   <action id="ToggleInlineHintsAction">
     <keyboard-shortcut first-keystroke="shift ctrl meta alt u" second-keystroke="i" />

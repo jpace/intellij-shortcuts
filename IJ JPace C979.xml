@@ -8,9 +8,6 @@
   <action id="DebugClass">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="d" />
   </action>
-  <action id="EditorCloneCaretAbove">
-    <keyboard-shortcut first-keystroke="shift ctrl meta y" />
-  </action>
   <action id="EditorDeleteLine">
     <keyboard-shortcut first-keystroke="shift ctrl meta back_space" second-keystroke="back_space" />
   </action>
@@ -66,7 +63,7 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta u" second-keystroke="h" />
   </action>
   <action id="IntentionActionAsAction_com.intellij.openapi.editor.actions.FlipCommaIntention">
-    <keyboard-shortcut first-keystroke="shift ctrl meta comma" />
+    <keyboard-shortcut first-keystroke="shift ctrl alt e" second-keystroke="comma" />
   </action>
   <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.k2.codeinsight.intentions.RemoveAllArgumentNamesIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="d" />
@@ -110,6 +107,7 @@
   <action id="Stop">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="s" />
   </action>
+  <action id="TextSearchAction" />
   <action id="ToggleBookmarkWithMnemonic">
     <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="multiply" />
   </action>

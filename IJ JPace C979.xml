@@ -109,8 +109,9 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="s" />
   </action>
   <action id="ShowBookmarks">
-    <keyboard-shortcut first-keystroke="shift ctrl alt b" second-keystroke="begin" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="m" />
   </action>
+  <action id="ShowTypeBookmarks" />
   <action id="Stop">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="s" />
   </action>

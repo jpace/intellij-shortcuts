@@ -5,11 +5,9 @@
   <action id="CloseContent">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="w" />
   </action>
+  <action id="DatabaseView.OpenDdlInConsole" />
   <action id="DebugClass">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="d" />
-  </action>
-  <action id="EditorCloneCaretAbove">
-    <keyboard-shortcut first-keystroke="shift ctrl meta y" />
   </action>
   <action id="EditorDeleteLine">
     <keyboard-shortcut first-keystroke="shift ctrl meta back_space" second-keystroke="back_space" />
@@ -45,19 +43,25 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta kp_right" />
   </action>
   <action id="GotoBookmark1">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="end" />
+    <keyboard-shortcut first-keystroke="shift ctrl alt b" second-keystroke="end" />
   </action>
   <action id="GotoBookmark2">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="kp_down" />
+    <keyboard-shortcut first-keystroke="shift ctrl alt b" second-keystroke="kp_down" />
   </action>
   <action id="GotoBookmark3">
     <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="page_down" />
   </action>
   <action id="GotoNextBookmark">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="plus" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="period" />
+  </action>
+  <action id="GotoNextBookmarkInEditor">
+    <keyboard-shortcut first-keystroke="shift ctrl alt b" second-keystroke="kp_right" />
   </action>
   <action id="GotoPreviousBookmark">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="minus" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="comma" />
+  </action>
+  <action id="GotoPreviousBookmarkInEditor">
+    <keyboard-shortcut first-keystroke="shift ctrl alt b" second-keystroke="kp_left" />
   </action>
   <action id="GotoTest">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="t" />
@@ -66,7 +70,7 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta u" second-keystroke="h" />
   </action>
   <action id="IntentionActionAsAction_com.intellij.openapi.editor.actions.FlipCommaIntention">
-    <keyboard-shortcut first-keystroke="shift ctrl meta comma" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta comma" second-keystroke="shift ctrl meta comma" />
   </action>
   <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.k2.codeinsight.intentions.RemoveAllArgumentNamesIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="d" />
@@ -86,9 +90,7 @@
   <action id="RecentFiles">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="f" />
   </action>
-  <action id="RecentLocations">
-    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="l" />
-  </action>
+  <action id="RecentLocations" />
   <action id="ReformatCode">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="k" />
   </action>
@@ -105,13 +107,23 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="s" />
   </action>
   <action id="ShowBookmarks">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="begin" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="m" />
+  </action>
+  <action id="ShowTypeBookmarks">
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="n" />
   </action>
   <action id="Stop">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="s" />
   </action>
+  <action id="SurroundWith">
+    <keyboard-shortcut first-keystroke="ctrl alt t" />
+  </action>
+  <action id="TextSearchAction" />
+  <action id="ToggleBookmark">
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="j" />
+  </action>
   <action id="ToggleBookmarkWithMnemonic">
-    <keyboard-shortcut first-keystroke="shift ctrl meta begin" second-keystroke="multiply" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="l" />
   </action>
   <action id="ToggleInlineHintsAction">
     <keyboard-shortcut first-keystroke="shift ctrl meta u" second-keystroke="i" />

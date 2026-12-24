@@ -2,6 +2,10 @@
   <action id="Back">
     <keyboard-shortcut first-keystroke="shift ctrl meta kp_left" />
   </action>
+  <action id="ChooseRunConfiguration">
+    <keyboard-shortcut first-keystroke="shift alt f10" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="l" />
+  </action>
   <action id="CloseContent">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="w" />
   </action>
@@ -72,11 +76,11 @@
   <action id="IntentionActionAsAction_com.intellij.openapi.editor.actions.FlipCommaIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta comma" second-keystroke="shift ctrl meta comma" />
   </action>
+  <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.codeInsight.intentions.shared.RemoveUnnecessaryParenthesesIntention">
+    <keyboard-shortcut first-keystroke="shift ctrl meta back_space" second-keystroke="shift 9" />
+  </action>
   <action id="IntentionActionAsAction_org.jetbrains.kotlin.idea.k2.codeinsight.intentions.RemoveAllArgumentNamesIntention">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="d" />
-  </action>
-  <action id="NextSplitter">
-    <keyboard-shortcut first-keystroke="shift ctrl meta kp_right" />
   </action>
   <action id="OptimizeImports">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="o" />
@@ -84,18 +88,21 @@
   <action id="ParameterNameHints.Toggle">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="i" />
   </action>
-  <action id="PrevSplitter">
-    <keyboard-shortcut first-keystroke="shift ctrl meta kp_left" />
-  </action>
   <action id="RecentFiles">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="f" />
   </action>
-  <action id="RecentLocations" />
+  <action id="RecentLocations">
+    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="j" />
+  </action>
   <action id="ReformatCode">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="k" />
   </action>
   <action id="RenameElement">
-    <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="r" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta r" second-keystroke="r" />
+  </action>
+  <action id="Rerun">
+    <keyboard-shortcut first-keystroke="ctrl f5" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="r" />
   </action>
   <action id="RerunFailedTests">
     <keyboard-shortcut first-keystroke="shift ctrl meta l" second-keystroke="f" />
@@ -123,7 +130,7 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="j" />
   </action>
   <action id="ToggleBookmarkWithMnemonic">
-    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="l" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="l" />
   </action>
   <action id="ToggleInlineHintsAction">
     <keyboard-shortcut first-keystroke="shift ctrl meta u" second-keystroke="i" />

@@ -91,7 +91,9 @@
   <action id="RecentFiles">
     <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="f" />
   </action>
-  <action id="RecentLocations" />
+  <action id="RecentLocations">
+    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="j" />
+  </action>
   <action id="ReformatCode">
     <keyboard-shortcut first-keystroke="shift ctrl meta k" second-keystroke="k" />
   </action>
@@ -128,7 +130,7 @@
     <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="j" />
   </action>
   <action id="ToggleBookmarkWithMnemonic">
-    <keyboard-shortcut first-keystroke="shift ctrl meta j" second-keystroke="l" />
+    <keyboard-shortcut first-keystroke="shift ctrl meta m" second-keystroke="l" />
   </action>
   <action id="ToggleInlineHintsAction">
     <keyboard-shortcut first-keystroke="shift ctrl meta u" second-keystroke="i" />
